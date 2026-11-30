@@ -79,6 +79,6 @@ local function patchProjectTitle(plugin)
 end
 
 -- Register the patch with Project: Title plugin
-userpatch.registerPatchPluginFunc("coverbrowser", patchProjectTitle)
+userpatch.registerPatchPluginFunc("projecttitle", patchProjectTitle)
 
 logger.info("User patch applied: Project: Title trailing article enabled")
